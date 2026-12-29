@@ -46,6 +46,18 @@ dsh plugin add dsh-marathon-coach
 - **训练课表**：在对话中让教练生成或更新课表，或通过 `marathon_coach_plan` 写入。课表关联 `workoutId` 后会标记为已完成，并从“接下来还未跑的课表”中移除。
 - **其他页签**：`训练记录`、`训练计划`、`比赛` 提供完整明细管理。
 
+## 截图
+
+以下截图来自实际运行中的 DSH 看板（14 天窗口，已裁去应用侧边栏等界面元素）：
+
+![训练数据看板总览](assets/screenshots/01-overview.png)
+
+![恢复指标：睡眠评分、HRV、静息心率、压力与身体电量](assets/screenshots/02-recovery-metrics.png)
+
+![训练构成与恢复评分趋势](assets/screenshots/03-training-mix-readiness.png)
+
+![周跑量](assets/screenshots/04-weekly-volume.png)
+
 ## 数据、权限与限制
 
 - 训练、健康、课表与比赛数据仅保存在当前 DSH profile 的 `marathon_coach` 存储域中，不会上传到作者服务器；插件本身不包含遥测代码。
