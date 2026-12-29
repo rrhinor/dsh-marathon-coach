@@ -1,0 +1,38 @@
+{
+  "name": "dsh-marathon-coach",
+  "version": "1.0.0",
+  "description": "Marathon coach workspace: training log, recovery dashboard, periodized plan, and race management over Garmin data.",
+  "license": "MIT",
+  "author": "rrhinor",
+  "homepage": "https://github.com/rrhinor/dsh-marathon-coach#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rrhinor/dsh-marathon-coach.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rrhinor/dsh-marathon-coach/issues"
+  },
+  "keywords": ["deepseek", "harness", "dsh", "dsh-plugin", "marathon", "running", "garmin", "fitness", "coach"],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "assets/icon.png", "README.md", "LICENSE"],
+  "engines": { "dsh": "^0.4.0-rc.1" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
